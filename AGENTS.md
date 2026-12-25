@@ -32,6 +32,8 @@ The findings came from pi sessions in Oct 2026: a slide deck (`~/git/zeke/cf-bin
 
 A second pass mined the pi sessions under `~/.pi/agent/sessions/` that made real Paper calls: an LLM context window visualization (`llm-context-window-visualization`, direct `mcp` tool calls), the aly.wtf layout explorations (`writing-skills`), and the cfdev.school dashboard and dark mode variants (`cloudflare-dev-school`). Many sessions mention `mcp__paper` only because the tool list is in the system prompt, so to find new ones, parse the JSONL and count `toolCall` entries whose name or arguments reference `mcp__paper__` or `paper_`. When reviewing a session, check whether a failure came from parallel tool calls before recording it as a Paper quirk.
 
+The notes on running several agents at once and on the disconnection error come from Paper's [build log](https://paper.design/build-log) and videos (Dec 2026 web research), not from our sessions. They're marked as such in `SKILL.md`.
+
 ## Publishing
 
 - Install with `npx skills add zeke/paper-app-skill`. No build step.
